@@ -104,6 +104,8 @@ IATelligence is a Python script that will extract the IAT of a PE file and reque
 
 ### Preventing
 
+* [velopact-guard](https://github.com/AliAdil55/velopact-guard) - Zero-dependency 5.4 KB MIT ESM prompt injection firewall, PII/API-key redactor (OpenAI, Anthropic, AWS, GitHub, JWT, Luhn cards, SSN), and multi-model LLM cost guard running in <1 ms on Cloudflare Workers, Node, Bun, and browsers (by [Velopact](https://velopact.com)).
+
 ### Social Engineering
 
 * [ChatGPT-Web-Setting-Funny-Abuse](https://github.com/Esonhugh/ChatGPT-Web-Setting-Funny-Abuse) - Play with ChatGPT-Web and found the HTML rendering in description settings.
