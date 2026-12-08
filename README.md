@@ -131,6 +131,7 @@ IDA plugin which queries OpenAI's gpt-3.5-turbo language model to speed up rever
 * [openai-cti-summarizer](https://github.com/EC-DIGIT-CSIRC/openai-cti-summarizer) - openai-cti-summarizer is a tool for generating threat intelligence summary reports based on OpenAI's GPT-3.5 and GPT-4 API
 * [AdversaryGraph](https://github.com/anpa1200/adversarygraph) - AI-assisted CTI-to-detection workbench for ATT&CK/ATLAS mapping, IOC enrichment, TTP comparison, and analyst reporting; Malware Analysis mode is WIP.
 * [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Local-first runtime security for AI coding agents. Intercepts shell commands, secret reads, and MCP changes before execution with configurable protection levels.
+* [GlobalVisions Compliance Action](https://github.com/lrnzsp/globalvisions-compliance-action) - Zero-API-key GitHub Action for AI agent readiness audits (`llms.txt`, `robots.txt`, `agent-card.json`) and EU Cyber Resilience Act CycloneDX/OSV.dev CVE dependency checks in CI/CD pipelines.
 
 ---
 ## Cases
