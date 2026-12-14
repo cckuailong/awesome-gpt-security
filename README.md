@@ -104,6 +104,8 @@ IATelligence is a Python script that will extract the IAT of a PE file and reque
 
 ### Preventing
 
+* [Webin LLM Guardrail Firewall](https://webinstudio-plugins.github.io/webin-studio-products/guardrail.html) - Sub-2ms deterministic edge firewall and free zero-signup playground for prompt injection, invisible Unicode Tag (U+E0000) backdoors, 38+ API secret and PII redaction, SSRF URL checks, and SQL safety linting over REST and MCP.
+
 ### Social Engineering
 
 * [ChatGPT-Web-Setting-Funny-Abuse](https://github.com/Esonhugh/ChatGPT-Web-Setting-Funny-Abuse) - Play with ChatGPT-Web and found the HTML rendering in description settings.
