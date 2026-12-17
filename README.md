@@ -46,6 +46,7 @@ Here is [A nice tool](https://github.com/cckuailong/SuperAdapters) to Finetune A
 * [secgpt](https://github.com/Clouditera/secgpt) - Cyber security LLM(Lora finetuned with baichuan-13B using some material of cyber security)
 * [HackerGPT-2.0](https://github.com/Hacker-GPT/HackerGPT-2.0) - HackerGPT is your indispensable digital companion in the world of hacking. 
 * [LuaN1aoAgent](https://github.com/SanMuzZzZz/LuaN1aoAgent) - LuaN1aoAgent is a fully autonomous AI penetration testing agent driven by graph-based cognitive reasoning.
+* [Scrokroad](https://scrokroad.com/?utm_source=github-cckuailong&utm_medium=listing&utm_campaign=distribution-1217) - Commercial OpenAI/Anthropic-compatible API serving open-weight models, including variants with refusal behaviour removed, for authorised pentest, vulnerability research and detection engineering; remote MCP server included.
 
 ### Audit
 
