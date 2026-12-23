@@ -104,7 +104,7 @@ IATelligence is a Python script that will extract the IAT of a PE file and reque
 
 ### Preventing
 
-* [Beacon Firewall](https://github.com/Beaconfirewall/beacon) - Local deterministic Rust firewall for AI agents and MCP tool calls. Its built-in MCP stdio proxy checks each proposed tool call against the user's own request and returns allow, flag, hold, or block before the action runs, in about 1 ms, with no cloud calls.
+* [Beacon Firewall](https://github.com/Beaconfirewall/beacon) - Offline AI firewall for AI agents and MCP tools in pure Rust, about 0.26 ms per check, 100% local. Caught 74/80 AgentDojo attacks (92.5%) on public benchmarks.
 
 ### Social Engineering
 
