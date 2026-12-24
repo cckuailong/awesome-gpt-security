@@ -104,6 +104,8 @@ IATelligence is a Python script that will extract the IAT of a PE file and reque
 
 ### Preventing
 
+* [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local CLI, MCP server, pre-commit hook, and GitHub Action that prevents leaked secrets, risky patterns, and missing quality gates in AI-assisted changes by scanning staged diffs before push. ISC.
+
 ### Social Engineering
 
 * [ChatGPT-Web-Setting-Funny-Abuse](https://github.com/Esonhugh/ChatGPT-Web-Setting-Funny-Abuse) - Play with ChatGPT-Web and found the HTML rendering in description settings.
