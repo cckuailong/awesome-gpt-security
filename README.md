@@ -172,6 +172,7 @@ IDA plugin which queries OpenAI's gpt-3.5-turbo language model to speed up rever
 * [Using LLMs to reverse JavaScript variable name minification](https://thejunkland.com/blog/using-llms-to-reverse-javascript-minification)
 * [CircleGuardBench - A full-fledged benchmark for evaluating protection capabilities of AI models](https://huggingface.co/blog/whitecircle-ai/circleguardbench)
 * [hego.red - Practical AI/LLM Red Teaming Notes](https://hego.red/)
+* [MCP Server Security Checklist (Hackerbane)](https://hackerbane.com/research/mcp-server-security-checklist) - Code-level hardening checklist for MCP servers and tool-calling agents grounded in merged fixes.
 
 ### Fun
 
