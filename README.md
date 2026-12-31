@@ -104,6 +104,8 @@ IATelligence is a Python script that will extract the IAT of a PE file and reque
 
 ### Preventing
 
+* [AgentFuse](https://github.com/vishalm/agentfuse) - Drop-in proxy for OpenAI and Anthropic that masks PII before prompts leave your network, stops runaway agent runs, holds risky tool calls for human approval, and writes tamper-evident receipts.
+
 ### Social Engineering
 
 * [ChatGPT-Web-Setting-Funny-Abuse](https://github.com/Esonhugh/ChatGPT-Web-Setting-Funny-Abuse) - Play with ChatGPT-Web and found the HTML rendering in description settings.
